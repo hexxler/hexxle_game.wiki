@@ -24,3 +24,6 @@ Damit die .tex Dateien auch korrekt kompiliert werden können sind folgende Zus�
 * Dokument mittels LuaLatex bauen (sollte ohnehin passieren, da MagicComment)
 * Inkscape muss per PATH zu finden sein. ([see](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/), einfach den Installationsorder von Inkscape verlinken. Bspw. 'C:/Program Files/Inkscape/bin')
 * ```--no-shell-escape``` Option dem build-Befehl hinzufügen ([see](https://tex.stackexchange.com/a/99476))
+
+## Zusatz
+* Für TexStudio lässt sich die Sprache für Spell Checks per Optionen->Settings->Language Check einstellen
