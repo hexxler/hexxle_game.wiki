@@ -26,4 +26,5 @@ Damit die .tex Dateien auch korrekt kompiliert werden können sind folgende Zus�
 * ```--no-shell-escape``` Option dem build-Befehl hinzufügen ([see](https://tex.stackexchange.com/a/99476))
 
 ## Zusatz
+* Glossar und Bibliographie erscheinen erst, nachdem sie per Tools->... kompiliert und anschliessend in die Hauptdatei eingebaut wurden.
 * Für TexStudio lässt sich die Sprache für Spell Checks per Optionen->Settings->Language Check einstellen
