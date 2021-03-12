@@ -23,7 +23,7 @@ Windows: Hierbei einfach die nötigen Files herunterladen, dann per Rechtsklick 
 Damit die .tex Dateien auch korrekt kompiliert werden können sind folgende Zusätze nötig:
 * Dokument mittels LuaLatex bauen (sollte ohnehin passieren, da MagicComment)
 * Inkscape muss per PATH zu finden sein. ([see](https://www.architectryan.com/2018/03/17/add-to-the-path-on-windows-10/), einfach den Installationsorder von Inkscape verlinken. Bspw. 'C:/Program Files/Inkscape/bin')
-* ```--no-shell-escape``` Option dem build-Befehl hinzufügen ([see](https://tex.stackexchange.com/a/99476))
+* ```--shell-escape``` Option dem build-Befehl hinzufügen ([see](https://tex.stackexchange.com/a/99476))
 
 ## Zusatz
 * Glossar und Bibliographie erscheinen erst, nachdem sie per Tools->... kompiliert und anschliessend in die Hauptdatei eingebaut wurden.
