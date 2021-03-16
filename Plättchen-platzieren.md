@@ -8,4 +8,4 @@ Im folgenden wird detailliert, was die Voraussetzungen zum Platzieren eines Plä
 5. Das Plättchen rechnet die gewonnen Punkte anhand des eigenen Plättchentyps und der Typen der relevanten Plättchen aus.
 6. Die Punkte werden dem Punktestand gut geschrieben.
 7. Das Plättchen wendet sein eigenes Plättchen verhalten an und führt dementsprechende Effekte auf andere Plättchen auf dem Spielfeld aus, die als relevant eingestuft wurden.
-8. Das nächste Plättchen kann platziert werden -> 2.
+8. Das nächste Plättchen kann platziert werden, sofern dem Spieler noch Plättchen zur Verfügung stehen. -> 2.
