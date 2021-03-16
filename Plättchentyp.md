@@ -25,7 +25,7 @@ Für die Beziehungen starten wir mit folgenden Punkteverhältnissen:
 
 | Typ des zu platzierenden Plättchen | Rot | Blau | Grün |
 |------------------------------------|----:|-----:|-----:|
-| Rot                                |   0 |   +1 |   -1 |
+| Rot                                |   0 |   -1 |   +1 |
 | Blau                               |  +1 |   +1 |   -2 |
 | Grün                               |  -1 |   -1 |   +2 |
 
