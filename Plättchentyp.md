@@ -12,8 +12,8 @@ Wir wählen für die Bezeichnungen der Typen Farbnamen und starten hier mit
 Für die Beziehungen starten wir mit folgenden Punkteverhältnissen:
 * Rot
   - Rot: + 0
-  - Blau: + 1
-  - Grün: - 1
+  - Blau: - 1
+  - Grün: + 1
 * Blau
   - Rot: + 1
   - Blau: + 1
