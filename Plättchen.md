@@ -9,8 +9,5 @@ Ein Plättchen erfüllt folgende Kriterien:
   - Punkteberechnung, die den eigenen Platz, den eigenen Plättchentyp, die eigene Plättchenart und die Typen der Plättchen, die durch die eigene Plättchenart ausgemacht werden, verbindet und daraus die erhaltenen Punkte berechnet.
   - Verhaltensanwendung, die den eigenen Platz, das eigene Plättchenverhalten und die Plättchen, die durch die eigene Plättchenart ausgemacht werden verbindet und entsprechend dem eigenen Verhalten weitere Aktionen ausführt.
 
-Für den Anfang starten wir mit folgendem Verhalten:
-* Effektlos
-
 ## Implementationsvorschlag
 Composition
