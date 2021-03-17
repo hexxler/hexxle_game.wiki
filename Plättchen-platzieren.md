@@ -1,6 +1,6 @@
 # Plättchen platzieren
 ## Vorgabe
-Im folgenden wird detailliert, was die Voraussetzungen zum Platzieren eines [Plättchens](https://github.com/hexxler/hexxle_game/wiki/Pl%C3%A4ttchen) sind und die anschliessenden Auswirkungen:
+Im Folgenden wird detailliert, was die Voraussetzungen zum Platzieren eines [Plättchens](https://github.com/hexxler/hexxle_game/wiki/Pl%C3%A4ttchen) sind und die anschliessenden Auswirkungen:
 1. (Wenn noch kein Plättchen liegt, ist das erste Plättchen frei setzbar)
 2. Ein Plättchen kann nur dort platziert werden, wo es an ein bereits platziertes Plättchen angrenzt.
 3. Ist der Ort gefunden, an dem man das Plättchen platzieren möchte, wird das Plättchen dort abgelegt.
