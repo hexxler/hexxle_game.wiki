@@ -7,5 +7,5 @@ Für das Schätzen von Tasks verwenden wir folgende Skala und deren ungefähre U
 |      1      |   0-1.5 |
 |      2      |   1.5-3 |
 |      3      |     3-5 |
-|      4      |     5-8 |
-|      5      |    8-16 |
+|      5      |     5-8 |
+|      8      |    8-16 |
