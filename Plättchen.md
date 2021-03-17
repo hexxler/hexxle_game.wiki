@@ -1,7 +1,7 @@
 # Plättchen
 ## Vorgabe
 Ein Plättchen erfüllt folgende Kriterien:
-* Es hat einen Status (im Stapel, in der Auslage, auf dem Spielfeld).
+* Es hat einen Status (im [Stapel](https://github.com/hexxler/hexxle_game/wiki/Pl%C3%A4ttchenstapel), in der Auslage, auf dem Spielfeld).
 * Es hat einen Platz im Stapel, in der Auslage oder im Spielfeld.
 * Es hat ein Plättchenobjekt, das das Plättchen visuell repräsentiert.
 * Es hat einen [Plättchentyp](https://github.com/hexxler/hexxle_game/wiki/Pl%C3%A4ttchentyp).
